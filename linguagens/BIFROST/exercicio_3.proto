@@ -1,0 +1,9 @@
+syntax = "proto3";
+package bifrost.exercises;
+
+message Weather {
+  string station = 1;
+  double temperature_celsius = 2;
+  double pressure_hpa = 3;
+  bool raining = 4;
+}

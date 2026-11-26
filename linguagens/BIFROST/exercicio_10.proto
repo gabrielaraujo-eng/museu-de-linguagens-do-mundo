@@ -1,0 +1,9 @@
+syntax = "proto3";
+package bifrost.exercises;
+
+message AuditEntry {
+  string actor = 1;
+  string action = 2;
+  int64 occurred_at_unix = 3;
+  map<string, string> context = 4;
+}

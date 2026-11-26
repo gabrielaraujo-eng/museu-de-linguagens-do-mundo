@@ -1,0 +1,11 @@
+syntax = "proto3";
+package bifrost.examples;
+
+message Event {
+  string id = 1;
+  oneof payload {
+    string text = 2;
+    bytes binary = 3;
+    int64 count = 4;
+  }
+}

@@ -1,0 +1,9 @@
+syntax = "proto3";
+package bifrost.exercises;
+
+message FileRecord {
+  string path = 1;
+  uint64 size_bytes = 2;
+  bytes sha256 = 3;
+  bool compressed = 4;
+}

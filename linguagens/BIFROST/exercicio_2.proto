@@ -1,0 +1,12 @@
+syntax = "proto3";
+package bifrost.exercises;
+
+message Order {
+  string order_id = 1;
+  repeated LineItem item = 2;
+}
+message LineItem {
+  string sku = 1;
+  uint32 quantity = 2;
+  int64 price_cents = 3;
+}

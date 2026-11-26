@@ -1,28 +1,23 @@
 # BIFROST
 
-**Ano de Criação:** 2019
+**Ano de referência do catálogo:** 2019
+**Formato adotado:** Protocol Buffers (`.proto`)
 
-## Descrição
+## Identidade
 
-Esta pasta contém exemplos de código em BIFROST, organizados de forma progressiva para facilitar o aprendizado.
+Bifrost não é uma linguagem de programação independente. Neste catálogo, Bifrost representa a plataforma de scripts e bibliotecas que usa Google Protocol Buffers para transportar estruturas de dados entre linguagens. Por isso, os exemplos autênticos são esquemas `.proto` compatíveis com `protoc`, e não arquivos fictícios `.bifrost` ou `.bf`.
 
-## Exemplos Inclusos
+## Sintaxe e escopo
 
-Os exemplos cobrem os seguintes tópicos:
+Os esquemas usam `syntax = "proto3"`, `package`, mensagens, campos numerados, `repeated`, `enum`, `oneof`, mapas e imports. Os arquivos podem ser compilados para linguagens suportadas pelo Protocol Buffers; o projeto Bifrost documenta especialmente os fluxos Python, C++ e os esquemas `Object` e `NumTensor`.
 
-1. **exemplo_1.bifrost** - Olá Mundo
-2. **exemplo_2.bifrost** - Variáveis e Tipos
-3. **exemplo_3.bifrost** - Controle de Fluxo
-4. **exemplo_4.bifrost** - Loops (Repetições)
-5. **exemplo_5.bifrost** - Funções
-6. **exemplo_6.bifrost** - Estruturas de Dados
-7. **exemplo_7.bifrost** - Tratamento de Erros
-8. **exemplo_8.bifrost** - Manipulação de Strings
-9. **exemplo_9.bifrost** - Matemática
-10. **exemplo_10.bifrost** - Conceito Avançado / Algoritmos
+## Validação
 
-## Como Usar
+Os 20 esquemas foram revisados estaticamente contra a sintaxe proto3 e o modelo documentado pelo projeto Bifrost. O compilador `protoc` e as dependências do Bifrost não estão disponíveis neste ambiente, portanto a validação de compilação fica para o revisor ou CI.
 
-Navegue pelos exemplos em ordem para aprender os conceitos fundamentais de BIFROST.
-Cada arquivo contém comentários explicativos em português.
-\n## Nota de Auditoria\n\nEste README e os exemplos/exercícios desta linguagem estão atualmente sob auditoria para garantir a autenticidade e correção da sintaxe. Correções estão sendo aplicadas progressivamente.\n
+## Fontes
+
+- https://thebifrost.readthedocs.io/
+- https://thebifrost.readthedocs.io/en/latest/usage.html
+- https://thebifrost.readthedocs.io/en/latest/python.html
+- https://github.com/andrewrgarcia/bifrost
