@@ -1,28 +1,25 @@
 # BIBTEX
 
-**Ano de Criação:** 1985
+**Ano de criação:** 1985
+**Extensão adotada:** `.bib`
 
-## Descrição
+## Identidade
 
-Esta pasta contém exemplos de código em BIBTEX, organizados de forma progressiva para facilitar o aprendizado.
+BibTeX é uma ferramenta e um formato de base de dados bibliográfica usado com LaTeX. Um arquivo `.bib` contém entradas iniciadas por `@`, cada uma com tipo, chave de citação e campos. Não é uma linguagem de programação geral: os arquivos descrevem referências para que um estilo bibliográfico as formate.
 
-## Exemplos Inclusos
+## Sintaxe documentada
 
-Os exemplos cobrem os seguintes tópicos:
+Os exemplos usam tipos clássicos como `@article`, `@book`, `@inproceedings`, `@incollection`, `@manual`, `@mastersthesis`, `@phdthesis`, `@techreport`, `@proceedings` e `@misc`. Os nomes são separados por `and`; valores podem usar chaves ou aspas; `@string` define abreviações; `@preamble` e `@comment` são blocos especiais. Páginas usam `--` para indicar intervalo.
 
-1. **exemplo_1.bibtex** - Olá Mundo
-2. **exemplo_2.bibtex** - Variáveis e Tipos
-3. **exemplo_3.bibtex** - Controle de Fluxo
-4. **exemplo_4.bibtex** - Loops (Repetições)
-5. **exemplo_5.bibtex** - Funções
-6. **exemplo_6.bibtex** - Estruturas de Dados
-7. **exemplo_7.bibtex** - Tratamento de Erros
-8. **exemplo_8.bibtex** - Manipulação de Strings
-9. **exemplo_9.bibtex** - Matemática
-10. **exemplo_10.bibtex** - Conceito Avançado / Algoritmos
+## Uso típico
 
-## Como Usar
+Um documento LaTeX cita as chaves com `\cite{...}`, seleciona um estilo com `\bibliographystyle{...}` e aponta para a base com `\bibliography{...}`. A sequência tradicional é LaTeX, BibTeX e novas execuções de LaTeX para resolver referências.
 
-Navegue pelos exemplos em ordem para aprender os conceitos fundamentais de BIBTEX.
-Cada arquivo contém comentários explicativos em português.
-\n## Nota de Auditoria\n\nEste README e os exemplos/exercícios desta linguagem estão atualmente sob auditoria para garantir a autenticidade e correção da sintaxe. Correções estão sendo aplicadas progressivamente.\n
+## Validação
+
+Os 20 arquivos foram revisados estaticamente contra o formato BibTeX clássico e os campos obrigatórios documentados por Oren Patashnik. O executável `bibtex` não está disponível neste ambiente.
+
+## Fontes
+
+- https://www.bibtex.org/Format/
+- https://www.ntg.nl/literatuur/patashnik/btxdoc.pdf
