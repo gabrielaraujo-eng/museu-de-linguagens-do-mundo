@@ -1,1 +1,2 @@
-// Sintaxe para func em BRAINFUCK
+Comment: movimenta cinco unidades para a celula seguinte
++++++[>+<-]>++++++.

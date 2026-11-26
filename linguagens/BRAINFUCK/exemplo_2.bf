@@ -1,1 +1,2 @@
-// Sintaxe para vars em BRAINFUCK
+Comment: imprime a letra A (65)
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++.

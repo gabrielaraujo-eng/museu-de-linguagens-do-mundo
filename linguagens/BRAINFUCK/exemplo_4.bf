@@ -1,1 +1,2 @@
-// Sintaxe para loop em BRAINFUCK
+Comment: soma duas unidades preparadas na primeira celula
++++>+++++[<+>-]<.
