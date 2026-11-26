@@ -1,0 +1,8 @@
+syntax = "proto3";
+package bifrost.examples;
+
+message Matrix {
+  uint32 rows = 1;
+  uint32 columns = 2;
+  repeated float values = 3 [packed = true];
+}

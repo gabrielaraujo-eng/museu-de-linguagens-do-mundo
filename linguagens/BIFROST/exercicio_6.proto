@@ -1,0 +1,11 @@
+syntax = "proto3";
+package bifrost.exercises;
+
+message Pipeline {
+  string name = 1;
+  repeated Stage stage = 2;
+}
+message Stage {
+  string name = 1;
+  map<string, string> option = 2;
+}

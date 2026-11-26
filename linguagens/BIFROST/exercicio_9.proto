@@ -1,0 +1,8 @@
+syntax = "proto3";
+package bifrost.exercises;
+
+message Image {
+  uint32 width = 1;
+  uint32 height = 2;
+  repeated uint32 rgba = 3 [packed = true];
+}

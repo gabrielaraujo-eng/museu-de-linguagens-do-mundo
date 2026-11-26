@@ -1,0 +1,11 @@
+syntax = "proto3";
+package bifrost.exercises;
+
+message ApiResponse {
+  uint32 status_code = 1;
+  string request_id = 2;
+  oneof body {
+    string json = 3;
+    bytes blob = 4;
+  }
+}

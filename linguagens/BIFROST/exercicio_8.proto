@@ -1,0 +1,10 @@
+syntax = "proto3";
+package bifrost.exercises;
+
+message Graph {
+  repeated Node node = 1;
+}
+message Node {
+  string id = 1;
+  repeated string neighbor_id = 2;
+}

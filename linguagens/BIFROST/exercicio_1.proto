@@ -1,0 +1,8 @@
+syntax = "proto3";
+package bifrost.exercises;
+
+message Book {
+  string isbn = 1;
+  string title = 2;
+  repeated string author = 3;
+}

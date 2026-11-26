@@ -1,0 +1,9 @@
+syntax = "proto3";
+package bifrost.examples;
+
+message SensorReading {
+  string sensor_id = 1;
+  int64 timestamp_ms = 2;
+  double value = 3;
+  string unit = 4;
+}
