@@ -1,1 +1,2 @@
-// Sintaxe para string em BRAINFUCK
+Comment: le um caractere e devolve-o
+,.

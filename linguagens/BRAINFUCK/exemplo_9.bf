@@ -1,1 +1,2 @@
-// Sintaxe para math em BRAINFUCK
+Comment: copia o valor inicial para duas celulas
++++++[>+>+<<-]>>.

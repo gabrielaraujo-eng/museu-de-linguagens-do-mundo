@@ -1,28 +1,25 @@
 # BRAINFUCK
 
-**Ano de Criação:** 1993
+**Ano de criação:** 1993
+**Extensão adotada:** `.bf`
 
-## Descrição
+## Identidade
 
-Esta pasta contém exemplos de código em BRAINFUCK, organizados de forma progressiva para facilitar o aprendizado.
+Brainfuck é uma linguagem esotérica minimalista criada por Urban Müller. Um programa opera sobre uma fita de células e um ponteiro. Os oito comandos são `>` e `<` para mover o ponteiro, `+` e `-` para alterar a célula, `.` e `,` para saída e entrada, e `[` e `]` para laços condicionais. Qualquer outro caractere pode ser tratado como comentário pelo interpretador.
 
-## Exemplos Inclusos
+## Convenções usadas
 
-Os exemplos cobrem os seguintes tópicos:
+Os exemplos assumem células de 8 bits com aritmética modular, uma fita que começa em zero e saída baseada em códigos de caracteres. O tamanho da fita e o comportamento de EOF podem variar entre interpretadores; por isso os exemplos evitam depender de uma implementação específica. O arquivo usa `.bf`, a extensão convencional para programas Brainfuck.
 
-1. **exemplo_1.brainfuck** - Olá Mundo
-2. **exemplo_2.brainfuck** - Variáveis e Tipos
-3. **exemplo_3.brainfuck** - Controle de Fluxo
-4. **exemplo_4.brainfuck** - Loops (Repetições)
-5. **exemplo_5.brainfuck** - Funções
-6. **exemplo_6.brainfuck** - Estruturas de Dados
-7. **exemplo_7.brainfuck** - Tratamento de Erros
-8. **exemplo_8.brainfuck** - Manipulação de Strings
-9. **exemplo_9.brainfuck** - Matemática
-10. **exemplo_10.brainfuck** - Conceito Avançado / Algoritmos
+## Exemplos e exercícios
 
-## Como Usar
+Os exemplos cobrem saída de caracteres, inicialização de células, laços de contagem, movimentação de valores, entrada, cópia, multiplicação, limpeza de células e composição de rotinas. Os exercícios são programas completos que podem ser executados e estudados, não pseudocódigo.
 
-Navegue pelos exemplos em ordem para aprender os conceitos fundamentais de BRAINFUCK.
-Cada arquivo contém comentários explicativos em português.
-\n## Nota de Auditoria\n\nEste README e os exemplos/exercícios desta linguagem estão atualmente sob auditoria para garantir a autenticidade e correção da sintaxe. Correções estão sendo aplicadas progressivamente.\n
+## Validação
+
+A validação foi estática contra a referência de comandos Brainfuck e contra as convenções documentadas pela comunidade. Nenhum interpretador Brainfuck estava instalado neste ambiente.
+
+## Fontes
+
+- https://brainfuck.org/brainfuck.html
+- https://esolangs.org/wiki/Brainfuck

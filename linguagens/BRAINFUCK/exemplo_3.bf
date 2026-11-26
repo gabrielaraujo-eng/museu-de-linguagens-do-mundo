@@ -1,1 +1,2 @@
-// Sintaxe para if em BRAINFUCK
+Comment: imprime ABC com tres celulas independentes
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++.+.+.

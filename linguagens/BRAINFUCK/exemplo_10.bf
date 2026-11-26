@@ -1,1 +1,2 @@
-// Sintaxe para sort em BRAINFUCK
+Comment: usa um contador para produzir cinco pontos
++++++[>.<-]

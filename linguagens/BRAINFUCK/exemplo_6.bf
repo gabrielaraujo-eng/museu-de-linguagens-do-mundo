@@ -1,1 +1,2 @@
-// Sintaxe para list em BRAINFUCK
+Comment: zera uma celula com o padrao [-]
+++++++++++[-].
