@@ -4,6 +4,10 @@ Museu digital e interativo sobre a história e a diversidade das linguagens de p
 
 A experiência funciona diretamente no navegador, com uma interface inspirada em um museu futurista e foco em exploração e aprendizagem.
 
+![Top Language](https://img.shields.io/github/languages/top/gabrielaraujo-eng/museu-de-linguagens-do-mundo)
+![Languages Count](https://img.shields.io/github/languages/count/gabrielaraujo-eng/museu-de-linguagens-do-mundo)
+![Code Size](https://img.shields.io/github/languages/code-size/gabrielaraujo-eng/museu-de-linguagens-do-mundo)
+
 ## Funcionalidades
 
 - Catálogo com 520 linguagens organizadas em ordem alfabética.
