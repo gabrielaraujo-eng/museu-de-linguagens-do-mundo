@@ -12,6 +12,8 @@ A experiência funciona diretamente no navegador, com uma interface inspirada em
 
 
 ![Repository Size](https://img.shields.io/github/repo-size/gabrielaraujo-eng/museu-de-linguagens-do-mundo)
+![Link Checker](https://github.com/gabrielaraujo-eng/museu-de-linguagens-do-mundo/actions/workflows/link-checker.yml/badge.svg)
+![Deploy Status](https://github.com/gabrielaraujo-eng/museu-de-linguagens-do-mundo/actions/workflows/pages.yml/badge.svg)
 ## Funcionalidades
 
 - Catálogo com 520 linguagens organizadas em ordem alfabética.
