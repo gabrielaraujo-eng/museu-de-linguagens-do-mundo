@@ -40,20 +40,6 @@ O conteúdo continua estático e não depende de banco de dados ou servidor de a
 - Highlight.js 11.9.0 via CDN
 - GitHub Pages para publicação
 
-## Executar localmente
-
-O projeto não exige instalação de dependências. Clone o repositório e sirva os arquivos estáticos com um servidor local:
-
-```bash
-git clone https://github.com/gabrielaraujo-eng/museu-de-linguagens-do-mundo.git
-cd museu-de-linguagens-do-mundo
-python3 -m http.server 8000
-```
-
-Depois, acesse <http://localhost:8000> no navegador.
-
-Também é possível usar qualquer servidor HTTP estático de sua preferência. Abrir o arquivo `index.html` diretamente pode limitar alguns recursos do navegador; por isso, recomenda-se usar um servidor local.
-
 ## Estrutura do projeto
 
 ```text
