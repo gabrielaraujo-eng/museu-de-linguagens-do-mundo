@@ -8,6 +8,7 @@ A experiência funciona diretamente no navegador, com uma interface inspirada em
 ![Languages Count](https://img.shields.io/github/languages/count/gabrielaraujo-eng/museu-de-linguagens-do-mundo)
 ![Code Size](https://img.shields.io/github/languages/code-size/gabrielaraujo-eng/museu-de-linguagens-do-mundo)
 
+![Repository Size](https://img.shields.io/github/repo-size/gabrielaraujo-eng/museu-de-linguagens-do-mundo)
 ## Funcionalidades
 
 - Catálogo com 520 linguagens organizadas em ordem alfabética.
