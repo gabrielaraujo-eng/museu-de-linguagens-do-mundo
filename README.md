@@ -1,4 +1,6 @@
 # Museu de Linguagens do Mundo
+![Banner do Museu de Linguagens do Mundo](og-share.png)
+
 
 Museu digital e interativo sobre a história e a diversidade das linguagens de programação. O projeto reúne um acervo navegável com **520 linguagens**, seus anos de referência, exemplos de código e exercícios introdutórios.
 
